@@ -1,0 +1,3 @@
+# requirements.txt
+duckdb==1.1.3
+pandas==2.2.3
