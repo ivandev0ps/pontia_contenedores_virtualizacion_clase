@@ -1,3 +1,4 @@
-/practica-airflow-etl/
-/sandbox/
-/kubernetes_final_session/
+/practica-airflow-etl/*
+/sandbox/*
+/practica-airflow-bindmount/*
+/kubernetes_final_session/*
